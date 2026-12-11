@@ -1,0 +1,28 @@
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Maquina: ampere | Job: 22885 | Tareas: 4
+Tamaños originales:
+-rw-rw-r--. 1 alumno07 alumno07 3590340 Dec 10 15:06 Sample1.fastq
+-rw-rw-r--. 1 alumno07 alumno07 3255604 Dec 10 15:06 Sample2.fastq
+-rw-rw-r--. 1 alumno07 alumno07 3589192 Dec 10 15:06 Sample3.fastq
+-rw-rw-r--. 1 alumno07 alumno07 3272948 Dec 10 15:06 Sample4.fastq
+
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+ampere | Sample4.fastq: 100000 -> 14284 lineas (25000 -> 3571 lecturas, 1/7)
+ampere | Sample3.fastq: 100000 -> 14284 lineas (25000 -> 3571 lecturas, 1/7)
+ampere | Sample2.fastq: 100000 -> 14284 lineas (25000 -> 3571 lecturas, 1/7)
+ampere | Sample1.fastq: 100000 -> 14284 lineas (25000 -> 3571 lecturas, 1/7)
+real 0.396s	user 0.026s	sys 0.015s
+
+Tamaños tras el corte:
+-rw-rw-r--. 1 alumno07 alumno07 513180 Dec 11 13:39 Sample1.fastq
+-rw-rw-r--. 1 alumno07 alumno07 458684 Dec 11 13:39 Sample2.fastq
+-rw-rw-r--. 1 alumno07 alumno07 512498 Dec 11 13:39 Sample3.fastq
+-rw-rw-r--. 1 alumno07 alumno07 467540 Dec 11 13:39 Sample4.fastq
