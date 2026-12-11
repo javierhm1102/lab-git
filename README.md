@@ -1,6 +1,5 @@
 # lab-git
 
-Repositorio del Laboratorio 3 (Control de versiones con Git y GitHub) de la asignatura
-Cloud, HPC & Bio del Máster en Bioinformática de la Universidad de Murcia.
-
+Repositorio del ejercicio entregable Laboratorio 3, en la asignatura Computacion en la Nube e Infraestructuras de Alto Rendimiento.
+Curso: Bioinformatica UMU // 2026/2027
 Autor: Javier Hernández Marín (alumno07)
